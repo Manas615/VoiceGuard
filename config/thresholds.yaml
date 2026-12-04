@@ -1,0 +1,6 @@
+version: 1
+thresholds:
+  low: 20
+  medium: 40
+  high: 70
+  critical: 90

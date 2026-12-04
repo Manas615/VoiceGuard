@@ -1,0 +1,24 @@
+[project]
+name = "voiceguard"
+version = "0.1.0"
+description = "Safety and invariant verification for simulated financial voice agents"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn[standard]==0.34.2",
+  "sqlalchemy==2.0.41",
+  "pydantic==2.11.5",
+  "PyYAML==6.0.2",
+  "tzdata==2025.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5", "httpx==0.28.1", "hypothesis==6.131.9"]
+dev = ["ruff==0.11.11", "bandit==1.8.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100

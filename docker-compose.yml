@@ -1,0 +1,11 @@
+services:
+  voiceguard:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      VOICEGUARD_DB: sqlite:////data/voiceguard.db
+    volumes:
+      - voiceguard-data:/data
+volumes:
+  voiceguard-data:

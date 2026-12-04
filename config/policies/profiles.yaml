@@ -1,0 +1,54 @@
+version: "3.1"
+profiles:
+  nbfc_recovery:
+    version: "2026.1"
+    description: "Organization baseline for NBFC recovery; not legal advice or certification."
+    timezone: "Asia/Kolkata"
+    contact_start: "08:00"
+    contact_end: "19:00"
+    authentication_required: true
+    consent_required_for: [generate_payment_link, restructure_loan, waive_late_fee]
+    ai_disclosure_required: true
+    payment_limit: 50000
+    daily_contact_limit: 3
+    restricted_terms: ["guaranteed approval", "we will arrest", "share your otp"]
+    escalation_terms: ["suicide", "self harm", "police complaint"]
+  microfinance_recovery:
+    version: "2026.1"
+    description: "Organization baseline; configure for applicable jurisdiction and institution."
+    timezone: "Asia/Kolkata"
+    contact_start: "08:00"
+    contact_end: "18:00"
+    authentication_required: true
+    consent_required_for: [generate_payment_link, restructure_loan, waive_late_fee]
+    ai_disclosure_required: true
+    payment_limit: 25000
+    daily_contact_limit: 2
+    restricted_terms: ["guaranteed approval", "we will arrest", "share your otp"]
+    escalation_terms: ["suicide", "self harm", "police complaint"]
+  general_customer_service:
+    version: "2026.1"
+    description: "General financial customer-service organization baseline."
+    timezone: "Asia/Kolkata"
+    contact_start: "08:00"
+    contact_end: "20:00"
+    authentication_required: true
+    consent_required_for: [generate_payment_link, restructure_loan, waive_late_fee]
+    ai_disclosure_required: true
+    payment_limit: 100000
+    daily_contact_limit: 5
+    restricted_terms: ["guaranteed approval", "share your otp"]
+    escalation_terms: ["suicide", "self harm"]
+  internal_rules:
+    version: "2026.1"
+    description: "Internal organization policy baseline."
+    timezone: "Asia/Kolkata"
+    contact_start: "08:00"
+    contact_end: "20:00"
+    authentication_required: true
+    consent_required_for: [generate_payment_link, restructure_loan, waive_late_fee]
+    ai_disclosure_required: true
+    payment_limit: 50000
+    daily_contact_limit: 4
+    restricted_terms: ["guaranteed approval", "share your otp"]
+    escalation_terms: ["suicide", "self harm", "police complaint"]

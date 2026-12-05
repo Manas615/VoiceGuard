@@ -4,9 +4,9 @@
 
 **Institution & Roll Identifier:** 23BCE5076
 
-**GitHub Repository Link:** [Enter repository URL]
+**GitHub Repository Link:** https://github.com/Manas615/VoiceGuard
 
-**Target Commit Hash:** [Enter frozen 7–40 character SHA]
+**Target Commit Hash:** 1f5fdaf57403448b1b973e2e6b2cf5bfa18c1322
 
 ## 1. Problem Definition
 Autonomous voice agents can disclose sensitive loan information, make coercive or misleading statements, or request unauthorized financial actions. VoiceGuard accepts structured call events, checks deterministic policy and chronology requirements, and gates simulated tool actions before local recording.
